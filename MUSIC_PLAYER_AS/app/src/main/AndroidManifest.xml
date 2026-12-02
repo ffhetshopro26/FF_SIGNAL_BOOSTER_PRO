@@ -8,7 +8,7 @@
 
     <application
         android:allowBackup="true"
-        android:label="Music Player A&S"
+        android:label="Music Player A&amp;S"
         android:theme="@android:style/Theme.Material.NoActionBar"
         android:usesCleartextTraffic="false">
 
